@@ -35,3 +35,7 @@ If any of the three fails, re-explain the point in a different way and practice 
 - GitHub: public repo `mousadarali/playwright-101-certification`. Never commit `node_modules/`, `.env`, reports or test results.
   Show the learner what will be pushed before pushing.
 - Ask before downloading anything large.
+
+## Skills (project-scoped, in `.claude/skills/`)
+- `playwright-best-practices` (currents-dev, markdown only, audits passed) — consult it when teaching or reviewing tests.
+- `playwright-cli` (Microsoft) was reviewed and **deferred**: Snyk flagged high risk and it needs a global install. Use the built-in browser to inspect pages instead.
